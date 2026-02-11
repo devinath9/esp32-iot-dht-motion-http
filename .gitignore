@@ -1,0 +1,11 @@
+# ESP-IDF build artifacts
+build/
+sdkconfig.old
+sdkconfig.backup
+
+# Python cache
+__pycache__/
+
+# OS files
+.DS_Store
+
